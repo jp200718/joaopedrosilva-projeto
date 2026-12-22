@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>DashBoard</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+
+	<body>
+		<header>
+			<h1>DashBoard</h1>
+			<div class="header-actions">
+				<button id="btn-tema" class="btn-secundario" type="button">Modo Escuro</button>
+				<button id="btn-atualizar" type="button">Atualizar Dados</button>
+			</div>
+		</header>
+
+		<main>
+			<section class="card">
+				<h2>Clima de Goiânia</h2>
+				<div id="clima-conteudo" class="card-body">
+					<p>Temperatura: 28°C</p>
+					<p>Umidade: 70%</p>
+					<p>Condição: Ensolarado</p>
+				</div>
+			</section>
+
+			<section class="card">
+				<h2>Busca por CEP</h2>
+				<div class="input-group">
+					<input type="text" id="cep-input" placeholder="Digite o CEP" maxlength="9" />
+					<button id="btn-buscar-cep" type="button">BUSCAR</button>
+				</div>
+				<div id="cep-conteudo" class="card-body">
+					<p>Informe o CEP para a busca</p>
+				</div>
+			</section>
+
+			<section class="card">
+				<h2>Validador de CPF</h2>
+				<div class="input-group">
+					<input type="text" id="cpf-input" placeholder="000.000.000-00" maxlength="14" />
+					<button id="btn-validar-cpf" type="button">VALIDAR</button>
+				</div>
+				<div id="cpf-conteudo" class="card-body">
+					<p>Digite um CPF para verificar</p>
+				</div>
+			</section>
+
+			<section class="card">
+				<h2>Calculadora de IMC</h2>
+				<div class="input-group">
+					<input type="number" id="imc-peso" placeholder="Peso (kg)" step="0.1" min="1" />
+					<input type="number" id="imc-altura" placeholder="Altura (m)" step="0.01" min="0.5" />
+					<button id="btn-calcular-imc" type="button">CALCULAR</button>
+				</div>
+				<div id="imc-conteudo" class="card-body">
+					<p>Informe peso e altura (ex.: 1.80)</p>
+				</div>
+			</section>
+
+			<section class="card">
+				<h2>Gerador de Senha</h2>
+				<div class="input-group">
+					<input type="number" id="senha-tamanho" value="14" min="6" max="32" />
+					<button id="btn-gerar-senha" type="button">GERAR</button>
+				</div>
+				<div id="senha-conteudo" class="card-body">
+					<p>Escolha o tamanho (6 a 32) e clique em Gerar</p>
+				</div>
+			</section>
+
+			<section class="card">
+				<h2>Conversor de Moedas</h2>
+				<div class="input-group">
+					<input type="number" id="moeda-valor" placeholder="Valor em BRL" step="0.01" min="0" />
+					<select id="moeda-destino">
+						<option value="USD">USD (Dólar)</option>
+						<option value="EUR">EUR (Euro)</option>
+					</select>
+					<button id="btn-converter-moeda" type="button">CONVERTER</button>
+				</div>
+				<div id="moeda-conteudo" class="card-body">
+					<p>Digite um valor em reais para converter</p>
+				</div>
+			</section>
+
+			<section class="card">
+				<h2>Contador de Texto</h2>
+				<div class="input-group">
+					<textarea id="texto-input" rows="3" placeholder="Cole ou digite um texto..."></textarea>
+				</div>
+				<div id="texto-conteudo" class="card-body">
+					<p><strong>Caracteres:</strong> 0</p>
+					<p><strong>Sem espaços:</strong> 0</p>
+					<p><strong>Palavras:</strong> 0</p>
+				</div>
+			</section>
+		</main>
+
+		<script src="script.js"></script>
+	</body>
+</html>

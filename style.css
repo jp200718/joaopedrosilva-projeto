@@ -1,0 +1,133 @@
+:root {
+	--bg-color: #f4f7f6;
+	--card-bg: #ffffff;
+	--primary: #2563eb;
+	--secondary: #475569;
+	--text-main: #1e293b;
+	--text-muted: #64748b;
+	--border-color: #cbd5e1;
+	--input-bg: #f1f5f9;
+}
+
+body.dark-mode {
+	--bg-color: #1e293b;
+	--card-bg: #334155;
+	--primary: #3b82f6;
+	--secondary: #94a3b8;
+	--text-main: #f1f5f9;
+	--text-muted: #cbd5e1;
+	--border-color: #475569;
+	--input-bg: #475569;
+}
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+	background-color: var(--bg-color);
+	color: var(--text-main);
+	padding: 24px;
+	transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-bottom: 24px;
+}
+
+.header-actions {
+	display: flex;
+	gap: 10px;
+	border-radius: 5px;
+	padding: 5px;
+}
+
+main {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+	gap: 20px;
+	align-items: start;
+}
+
+.card {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+	background-color: var(--card-bg);
+	border: 1px solid var(--border-color);
+	border-bottom: 2px dashed var(--border-color);
+	border-radius: 10px;
+	padding: 20px;
+	box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+.card-body {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	color: var(--text-muted);
+}
+
+.card-body p {
+	color: var(--text-main);
+	word-break: break-word;
+}
+
+.input-group {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+input,
+select,
+textarea {
+	flex: 1 1 110px;
+	padding: 10px 12px;
+	border: 1px solid var(--border-color);
+	border-radius: 6px;
+	background-color: var(--input-bg);
+	color: var(--text-main);
+}
+
+textarea {
+	flex: 1 1 100%;
+	resize: vertical;
+}
+
+button {
+	padding: 10px 14px;
+	border: none;
+	border-radius: 6px;
+	background-color: var(--primary);
+	color: #ffffff;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+button:disabled {
+	opacity: 0.65;
+	cursor: not-allowed;
+}
+
+button.btn-secundario {
+	background-color: var(--secondary);
+}
+
+.status-ok {
+	color: #16a34a;
+	font-weight: 700;
+}
+
+.status-erro {
+	color: #dc2626;
+	font-weight: 700;
+}
